@@ -55,3 +55,7 @@ Vite reports approximately **235.43 kB JavaScript (73.27 kB gzip)**, **15.48 kB 
 ## Release evidence boundary
 
 The coordinating release agent records the exact published SHA, matching successful GitHub Actions run, actual public repository visibility, and verified live HTTPS URL after publication. Local passing checks alone do not establish those facts. No personal learning flags have been set.
+
+## Verified release checkpoint
+
+The public repository, tested application SHA, successful workflow and verified live demonstration are recorded in [the release checkpoint](release.md). Application status is **Implemented**; personal learning remains pending.

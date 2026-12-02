@@ -31,3 +31,7 @@ Real production-preview screenshots, captured with Playwright after successful r
 ## Live deployment
 
 Publication, exact commit SHA, matching CI run, and HTTPS behavior verification are recorded by the coordinating release step. A guessed URL is not evidence of a live deployment. Until that step is verified, use the reproducible local production demo above.
+
+## Verified release checkpoint
+
+The public repository, tested application SHA, successful workflow and verified live demonstration are recorded in [the release checkpoint](release.md). Application status is **Implemented**; personal learning remains pending.

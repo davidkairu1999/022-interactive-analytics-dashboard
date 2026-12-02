@@ -63,3 +63,7 @@ All source revenue is integer cents. Average order value divides total cents by 
 - [Project report / résumé evidence draft](docs/project-report.md)
 
 **Reserved independent challenge:** add comparison against the preceding equal-length period, including percentage changes and zero-baseline handling. It is deliberately unimplemented. Documentation review, personal walkthrough, and independent change remain pending; this project is not marked Completed.
+
+## Verified release checkpoint
+
+The public repository, tested application SHA, successful workflow and verified live demonstration are recorded in [the release checkpoint](docs/release.md). Application status is **Implemented**; personal learning remains pending.
